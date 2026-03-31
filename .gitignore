@@ -1,0 +1,30 @@
+# ==========================================
+# 1. Virtual Environment (Die Werkstatt)
+# ==========================================
+venv/
+env/
+
+# ==========================================
+# 2. Python Cache & Build Müll (Fabrik-Abgase)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+*.egg-info/
+.pytest_cache/
+
+# ==========================================
+# 3. Daten & Outputs (Die rohen Kartoffeln & das Apfelmus)
+# ==========================================
+# Wir ignorieren die generierten Daten, behalten aber die Ordnerstruktur (via .gitkeep)
+data/bronze/*
+data/silver/*
+data/gold/*
+!data/**/.gitkeep
+
+# Das Dashboard wird lokal generiert, muss nicht ins Repo
+kpi_dashboard.html
+
+# Mac OS Systemdateien (falls vorhanden)
+.DS_Store
